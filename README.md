@@ -3,7 +3,8 @@
 
 This project implements a basic autoencoder using Keras to learn compressed representations of handwritten digit images from the MNIST dataset. The trained model reconstructs input images, and the reconstructed outputs are visually compared with the original images.
 
-*Concept Used*
+
+#### *Concept Used*
 
 Unsupervised Learning
 
@@ -13,7 +14,8 @@ Dimensionality Reduction
 
 Image Reconstruction
 
-*Dataset*
+
+#### *Dataset*
 
 MNIST Dataset
 
@@ -25,7 +27,7 @@ Image size: 28 × 28 (flattened to 784 features)
 
 Loaded directly using tensorflow.keras.datasets
 
-*Tech Stack*
+#### *Tech Stack*
 
 Python
 
@@ -35,7 +37,8 @@ NumPy
 
 Matplotlib
 
-*Methodology*
+
+#### *Methodology*
 
 Load and normalize MNIST images
 
@@ -51,7 +54,7 @@ Train the model using Mean Squared Error loss
 
 Visualize and compare original vs reconstructed images
 
-*Results*
+#### *Results*
 
 The autoencoder successfully reconstructs digit images
 
@@ -59,20 +62,20 @@ Minor loss of detail due to compression
 
 Demonstrates effective feature learning in an unsupervised manner
 
-*Sample Output*
+#### *Sample Output*
 
 Top row: Original images
 Bottom row: Reconstructed images
 
-*How to Run*
+#### *How to Run*
 pip install tensorflow matplotlib numpy
 
 
-Run the notebook:
+#### Run the notebook:
 
 jupyter notebook DL_Practical_07.ipynb
 
-*Future Improvements*
+#### *Future Improvements*
 
 Implement a denoising autoencoder
 
